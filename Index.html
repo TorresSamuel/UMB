@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>AUREUS TIME | Alta Relojería</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuración personalizada de Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#121212',
+            gold: '#d4af37'
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-gray-200 font-sans">
+
+<!-- ================= HERO ================= -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+  <h1 class="font-serif text-5xl md:text-6xl text-white mb-6">
+    AUREUS TIME
+  </h1>
+  <p class="max-w-xl text-gray-400 mb-8">
+    Relojes de alta gama diseñados para quienes entienden el valor del tiempo.
+  </p>
+  <a href="#coleccion"
+     class="bg-gold text-black px-8 py-3 rounded-full font-medium hover:opacity-90 transition">
+    Explorar Colección
+  </a>
+</section>
+
+<!-- ================= COLECCIÓN ================= -->
+<section id="coleccion" class="px-6 py-20 max-w-7xl mx-auto">
+  <h2 class="font-serif text-4xl text-center mb-12">Colección Exclusiva</h2>
+
+  <!-- GRID DE PRODUCTOS -->
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <!-- PRODUCTO -->
+    <div class="bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1518544887879-5a8b6f2d7e37"
+           alt="Reloj de lujo"
+           class="h-64 w-full object-cover">
+
+      <div class="p-6">
+        <h3 class="font-serif text-2xl mb-2">Aureus Chrono I</h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Movimiento suizo automático, cristal de zafiro.
+        </p>
+        <p class="text-gold text-xl mb-4">$8.500 USD</p>
+
+        <!-- BOTONES DE PAGO -->
+        <div class="flex gap-3">
+          <a href="https://buy.stripe.com/test"
+             class="flex-1 text-center bg-gold text-black py-2 rounded-lg">
+            Comprar ahora
+          </a>
+          <a href="https://www.paypal.com"
+             class="flex-1 text-center border border-gold py-2 rounded-lg">
+            PayPal
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO -->
+    <div class="bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314"
+           class="h-64 w-full object-cover">
+
+      <div class="p-6">
+        <h3 class="font-serif text-2xl mb-2">Aureus Elite</h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Caja de acero pulido y resistencia al agua 300m.
+        </p>
+        <p class="text-gold text-xl mb-4">$6.900 USD</p>
+
+        <div class="flex gap-3">
+          <a href="https://buy.stripe.com/test"
+             class="flex-1 bg-gold text-black py-2 rounded-lg text-center">
+            Comprar ahora
+          </a>
+          <a href="https://www.paypal.com"
+             class="flex-1 border border-gold py-2 rounded-lg text-center">
+            PayPal
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTO -->
+    <div class="bg-[#1a1a1a] rounded-xl overflow-hidden shadow-lg">
+      <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa"
+           class="h-64 w-full object-cover">
+
+      <div class="p-6">
+        <h3 class="font-serif text-2xl mb-2">Aureus Legacy</h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Edición limitada con correa de cuero italiano.
+        </p>
+        <p class="text-gold text-xl mb-4">$9.800 USD</p>
+
+        <div class="flex gap-3">
+          <a href="https://buy.stripe.com/test"
+             class="flex-1 bg-gold text-black py-2 rounded-lg text-center">
+            Comprar ahora
+          </a>
+          <a href="https://www.paypal.com"
+             class="flex-1 border border-gold py-2 rounded-lg text-center">
+            PayPal
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= CONFIANZA ================= -->
+<section class="bg-[#1a1a1a] py-16">
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 text-center px-6">
+    <div>
+      <h3 class="font-serif text-2xl mb-2 text-gold">Garantía de Autenticidad</h3>
+      <p class="text-gray-400">
+        Cada reloj es certificado y verificado por expertos.
+      </p>
+    </div>
+    <div>
+      <h3 class="font-serif text-2xl mb-2 text-gold">Envío Asegurado</h3>
+      <p class="text-gray-400">
+        Entregas internacionales con seguro premium incluido.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section class="py-20 px-6 max-w-xl mx-auto">
+  <h2 class="font-serif text-3xl text-center mb-8">Contacto Personalizado</h2>
+
+  <form class="space-y-4">
+    <input type="text" placeholder="Nombre"
+           class="w-full p-3 bg-[#1a1a1a] rounded-lg outline-none">
+    <input type="email" placeholder="Correo"
+           class="w-full p-3 bg-[#1a1a1a] rounded-lg outline-none">
+    <textarea placeholder="Mensaje"
+              class="w-full p-3 bg-[#1a1a1a] rounded-lg outline-none"></textarea>
+
+    <button class="w-full bg-gold text-black py-3 rounded-lg">
+      Enviar mensaje
+    </button>
+  </form>
+</section>
+
+<!-- ================= WHATSAPP ================= -->
+<a href="https://wa.me/573000000000"
+   class="fixed bottom-6 right-6 bg-green-500 text-white px-5 py-3 rounded-full shadow-lg">
+  WhatsApp
+</a>
+
+</body>
+</html>
