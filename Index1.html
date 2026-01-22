@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marca de Relojes de Lujo</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configuración de colores personalizados -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: '#D4AF37'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="min-h-screen flex flex-col justify-center items-center text-center px-4">
+    
+    <!-- IMAGEN PRINCIPAL DEL RELOJ (PNG SIN FONDO) -->
+    <!-- Reemplaza src por la imagen premium del reloj -->
+    <img 
+      src="https://via.placeholder.com/300x300.png?text=RELOJ+PREMIUM"
+      alt="Reloj de Lujo"
+      class="w-64 mb-8"
+    />
+
+    <h1 class="text-3xl md:text-5xl font-bold mb-4">
+      Elegancia en tu muñeca
+    </h1>
+
+    <p class="text-gray-400 mb-8 max-w-md">
+      Relojes de lujo diseñados para quienes valoran el tiempo, el estilo y la exclusividad.
+    </p>
+
+    <a href="#catalogo" class="bg-gold text-black px-8 py-3 rounded-full font-semibold hover:scale-105 transition">
+      Ver Modelos
+    </a>
+  </section>
+
+  <!-- ================= CATÁLOGO ================= -->
+  <section id="catalogo" class="px-4 py-16">
+    <h2 class="text-2xl font-bold text-center mb-12">Nuestros Modelos</h2>
+
+    <div class="grid grid-cols-1 gap-8">
+
+      <!-- TARJETA PRODUCTO -->
+      <!-- Duplica este bloque si deseas más productos -->
+      <div class="bg-zinc-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 hover:shadow-gold/40 transition">
+        <!-- IMAGEN PNG SIN FONDO -->
+        <img src="https://via.placeholder.com/250x250.png?text=RELOJ+EJECUTIVO" class="mx-auto mb-4" />
+        <h3 class="text-xl font-semibold mb-2">Reloj Ejecutivo</h3>
+        <p class="text-gray-400 mb-4">Diseño elegante para líderes modernos.</p>
+        <a 
+          href="https://wa.me/573194445066?text=Hola,%20quiero%20comprar%20el%20reloj%20Ejecutivo%20y%20enviar%20mi%20comprobante%20de%20pago"
+          class="block text-center bg-gold text-black py-2 rounded-full font-medium">
+          Comprar
+        </a>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 hover:shadow-gold/40 transition">
+        <img src="https://via.placeholder.com/250x250.png?text=RELOJ+DEPORTIVO" class="mx-auto mb-4" />
+        <h3 class="text-xl font-semibold mb-2">Reloj Deportivo</h3>
+        <p class="text-gray-400 mb-4">Resistencia y estilo en cada movimiento.</p>
+        <a href="https://wa.me/573194445066?text=Hola,%20quiero%20comprar%20el%20reloj%20Deportivo%20y%20enviar%20mi%20comprobante%20de%20pago"
+           class="block text-center bg-gold text-black py-2 rounded-full font-medium">
+          Comprar
+        </a>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 hover:shadow-gold/40 transition">
+        <img src="https://via.placeholder.com/250x250.png?text=RELOJ+MINIMALISTA" class="mx-auto mb-4" />
+        <h3 class="text-xl font-semibold mb-2">Reloj Minimalista</h3>
+        <p class="text-gray-400 mb-4">Menos es más. Elegancia pura.</p>
+        <a href="https://wa.me/573194445066?text=Hola,%20quiero%20comprar%20el%20reloj%20Minimalista%20y%20enviar%20mi%20comprobante%20de%20pago"
+           class="block text-center bg-gold text-black py-2 rounded-full font-medium">
+          Comprar
+        </a>
+      </div>
+
+      <div class="bg-zinc-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 hover:shadow-gold/40 transition">
+        <img src="https://via.placeholder.com/250x250.png?text=RELOJ+DE+GALA" class="mx-auto mb-4" />
+        <h3 class="text-xl font-semibold mb-2">Reloj de Gala</h3>
+        <p class="text-gray-400 mb-4">Para ocasiones que merecen distinción.</p>
+        <a href="https://wa.me/573194445066?text=Hola,%20quiero%20comprar%20el%20reloj%20de%20Gala%20y%20enviar%20mi%20comprobante%20de%20pago"
+           class="block text-center bg-gold text-black py-2 rounded-full font-medium">
+          Comprar
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MÉTODOS DE PAGO ================= -->
+  <section class="px-4 py-16 bg-zinc-950">
+    <h2 class="text-2xl font-bold text-center mb-10">Métodos de Pago Seguros</h2>
+
+    <!-- NEQUI / DAVIPLATA -->
+    <div class="bg-zinc-900 rounded-xl p-6 mb-6">
+      <h3 class="text-lg font-semibold mb-4">Nequi / Daviplata</h3>
+
+      <!-- Reemplaza estas imágenes por tus QR reales -->
+      <div class="flex gap-4 mb-4">
+        <img src="https://via.placeholder.com/100x100.png?text=QR+NEQUI" />
+        <img src="https://via.placeholder.com/100x100.png?text=QR+DAVI" />
+      </div>
+
+      <p class="text-gold font-bold text-lg">📱 319 444 5066</p>
+    </div>
+
+    <!-- TRANSFERENCIA -->
+    <div class="bg-zinc-900 rounded-xl p-6 mb-6">
+      <h3 class="text-lg font-semibold mb-2">Transferencia Bancaria</h3>
+      <p class="text-gray-400">Banco: <!-- REEMPLAZAR --></p>
+      <p class="text-gray-400">Tipo de cuenta: <!-- REEMPLAZAR --></p>
+      <p class="text-gray-400">Número: <!-- REEMPLAZAR --></p>
+    </div>
+
+    <!-- BOTÓN PAGO -->
+    <a href="https://wa.me/573194445066?text=Hola,%20quiero%20comprar%20el%20reloj%20[NOMBRE]%20y%20enviar%20mi%20comprobante%20de%20pago"
+       class="block text-center bg-gold text-black py-4 rounded-full font-semibold">
+      Pagar ahora y enviar comprobante
+    </a>
+  </section>
+
+  <!-- ================= BOTÓN WHATSAPP FLOTANTE ================= -->
+  <a href="https://wa.me/573194445066"
+     class="fixed bottom-5 right-5 bg-green-500 p-4 rounded-full shadow-lg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="w-6 h-6" />
+  </a>
+
+</body>
+</html>
